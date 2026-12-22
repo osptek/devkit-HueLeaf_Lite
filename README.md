@@ -30,7 +30,7 @@ HueLeaf Lite 是一枚 1.54 英寸的墨水屏挂件。用微信传图，最多�
 | :---: | :---: | :---: | :---: |
 | ![设备尾号示例 A123](docs/images/connect.png) | ![菜单](docs/images/menu-0.png) | ![相册第 1 页](docs/images/album-2.png) | ![墨水流体](docs/images/fluid.png) |
 
-1. 在照片页长按 **BOOT** 约 1 秒，记下设备名的末四位。如果开机时出现 TEST，先[完成自检](docs/factory.md)。
+1. 在照片页长按 **BOOT** 约 1 秒，记下设备名的末四位。如果开机时出现 TEST，先[完成自检](docs/factory.md)。一般情况下，出厂测试会完成TEST环节，在用户拿到手第一次开机的时候，会出现仅有的一次OPEN-OSPTEK动画
 2. 在微信中搜索小程序 **鱼鹰开源**，打开「彩叶 HueLeaf Lite → 选择设备」。核对尾号，确认蓝牙配对，等页面显示电量和已存张数。
 3. 点「刷新墨水屏图片」，选好照片，裁剪后生成预览。
 
