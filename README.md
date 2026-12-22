@@ -1,6 +1,6 @@
 # 彩叶 HueLeaf Lite
 
-[English](README_EN.md)　·　[V0.1 预发布](RELEASE.md)　·　[上手卡](docs/quickstart.pdf)　·　[使用手册](docs/03-User-Manual.pdf)
+[English](README_EN.md)　·　[V0.1 预发布](RELEASE.md)　·　[用户手册](docs/03-User-Manual.pdf)  ·　[规格书](docs/02-Specification.pdf)
 
 ![书包上的蓝鲸、挎包上的拿铁和手提包上的星球](docs/images/carry.png)
 
