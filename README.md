@@ -66,6 +66,9 @@ HueLeaf Lite 是一枚 1.54 英寸的墨水屏挂件。用微信传图，最多�
 | --- | --- |
 | 产品 | [产品介绍](docs/01-HueLeaf-Lite.pdf) · [规格书](docs/02-Specification.pdf) |
 | 硬件 | [原理图](hardware/HueLeaf_Lite_Schematic_V1.0.pdf) · [位号图](hardware/HueLeaf_Lite_Placement_V1.0.pdf) · [引脚表](docs/hardware.md) |
+
+我们预计推出新的外壳，目前正在注塑生产中，请等待...<img width="800" height="800" alt="05487159385e8df67255d6420acf02e1_720" src="https://github.com/user-attachments/assets/74377671-8f57-4915-87cf-b646b5e93739" />
+
 | 开发 | [BLE 协议](docs/ble.md) · [相册与存储](docs/storage.md) · [Python 示例](examples/README.md) · [ESP-IDF 外设探测](examples/lite_probe/README.md) |
 | 维护 | [固件说明](docs/firmware.md) · [验证记录](docs/validation.md) · [版本记录](CHANGELOG.md) · [反馈问题](CONTRIBUTING.md) |
 
