@@ -1,3 +1,47 @@
-# devkit-HueLeaf_Lite
-Please wait for the UPDATE
-请等待更新
+# 彩叶 HueLeaf Lite
+
+[English](README_EN.md)　·　[V0.1 预发布](RELEASE.md)　·　[上手卡](docs/quickstart.pdf)　·　[使用手册](docs/03-User-Manual.pdf)
+
+![书包上的蓝鲸、挎包上的拿铁和手提包上的星球](docs/images/carry.png)
+
+HueLeaf Lite 是一枚 1.54 英寸的墨水屏挂件。用微信传图，最多可存 10 张。短按 **POWER** 切换照片，关机后也能保留画面。
+
+## 传一张照片
+
+| 微信传图 | 菜单 | 相册 | 流体 |
+| :---: | :---: | :---: | :---: |
+| ![设备尾号示例 A123](docs/images/connect.png) | ![菜单](docs/images/menu-0.png) | ![相册第 1 页](docs/images/album-2.png) | ![墨水流体](docs/images/fluid.png) |
+
+1. 在照片页长按 **BOOT** 约 1 秒，记下设备名的末四位。如果开机时出现 TEST，先[完成自检](docs/factory.md)。
+2. 在微信中搜索小程序 **鱼鹰开源**，打开「彩叶 HueLeaf Lite → 选择设备」。核对尾号，确认蓝牙配对，等页面显示电量和已存张数。
+3. 点「刷新墨水屏图片」，选好照片，裁剪后生成预览。
+
+点 **刷新屏幕** 可更换当前画面，不占用相册空间。点 **存到设备** 可将照片存入相册，屏幕保持原样。
+
+**查看刚保存的照片。** 打开「设备存储」，点选对应的缩略图，再选「显示到墨水屏」。
+
+## 两个键怎么按
+
+| 在哪里 | 短按 BOOT | 短按 POWER |
+| --- | --- | --- |
+| 照片 | 打开菜单 | 下一张 |
+| 菜单 | 换一项 | 打开 |
+| 相册 | 移动选框，第 5 格后自动翻页 | 显示照片，选中「＋」则打开传图页 |
+| 流体 | 回菜单 | 重置墨水 |
+
+在菜单中长按 **BOOT** 约 1 秒可回到照片页。长按 **POWER** 约 2 秒可选择保留画面、清屏或取消。安装新固件后，第一次关机会显示白底字标和六色条。相册中的照片不会删除。
+
+[第一次使用](docs/getting-started.md)　·　[相册翻页与排序](docs/album.md)　·　[下载按键体验页](docs/try.html)　·　[常见问题](docs/troubleshooting.md)
+
+## 图纸和代码
+
+本页适用于固件 **1.0.2**、V1.0 主板和 240 × 240 E6 彩屏。按键体验页下载后可直接用浏览器打开，无需连接设备。
+
+| 资料 | 文件 |
+| --- | --- |
+| 产品 | [产品介绍](docs/01-HueLeaf-Lite.pdf) · [规格书](docs/02-Specification.pdf) |
+| 硬件 | [原理图](hardware/HueLeaf_Lite_Schematic_V1.0.pdf) · [位号图](hardware/HueLeaf_Lite_Placement_V1.0.pdf) · [引脚表](docs/hardware.md) |
+| 开发 | [BLE 协议](docs/ble.md) · [相册与存储](docs/storage.md) · [Python 示例](examples/README.md) · [ESP-IDF 外设探测](examples/lite_probe/README.md) |
+| 维护 | [固件说明](docs/firmware.md) · [验证记录](docs/validation.md) · [版本记录](CHANGELOG.md) · [反馈问题](CONTRIBUTING.md) |
+
+![彩叶 Lite 正面](docs/images/desk.png)

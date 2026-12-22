@@ -53,3 +53,14 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# HueLeaf Lite
+**/build/
+**/sdkconfig
+**/sdkconfig.old
+**/__pycache__/
+*.pyc
+*.bin
+.vscode/
+.DS_Store
+Thumbs.db
