@@ -24,6 +24,12 @@ Tap **BOOT** to open the menu. Tap it again to move the selection, then press **
 
 Hold BOOT for one second to return to your photo. Hold POWER for two seconds to choose whether to keep the picture or clear the screen. The first shutdown after installing a new build shows the HueLeaf Lite wordmark and a six-color strip. Your album stays intact.
 
+## Tools
+
+We’re planning an injection-molded case for HueLeaf Lite. As a little extra, we made a [case color picker](https://github.com/osptek/devkit-HueLeaf_Lite/raw/refs/heads/main/docs/HueLeaf-Lite%E8%AF%95%E8%89%B2%E5%99%A8.html). Download the file and open it in a browser to rotate the model, adjust the color and finish, and compare two options. Colors on screen may differ from the molded samples.
+
+Use the [image converter](https://github.com/WardHard/HueLeaf-Lite-Monitor) to preview photos on e-paper, adjust the crop and colors, and export a PNG preview or BIN pixel data.
+
 ## Hardware and examples
 
 This preview covers firmware **1.0.2** on V1.0 hardware with the 240 × 240 E6 panel. The guides and demo are in Chinese. To try the controls, download the [offline demo](docs/try.html) and open it in a browser. The package does not include product firmware.

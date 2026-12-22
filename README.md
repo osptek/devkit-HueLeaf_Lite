@@ -33,6 +33,12 @@ HueLeaf Lite 是一枚 1.54 英寸的墨水屏挂件。用微信传图，最多�
 
 [第一次使用](docs/getting-started.md)　·　[相册翻页与排序](docs/album.md)　·　[下载按键体验页](docs/try.html)　·　[常见问题](docs/troubleshooting.md)
 
+## 小工具
+
+我们计划推出彩叶 Lite 注塑外壳。为了方便大家调色，做了个小彩蛋，叫[外壳试色器](https://github.com/osptek/devkit-HueLeaf_Lite/raw/refs/heads/main/docs/HueLeaf-Lite%E8%AF%95%E8%89%B2%E5%99%A8.html)。下载后用浏览器打开，转动模型，调一调颜色和表面质感。点「存为对照」，换个颜色后，用「按住对比」查看前后的差别。实际颜色以打样为准。
+
+[图片转换器](https://github.com/WardHard/HueLeaf-Lite-Monitor) 可以预览照片在墨水屏上的效果，调整构图和颜色，导出 PNG 预览图或 BIN 像素数据。
+
 ## 图纸和代码
 
 本页适用于固件 **1.0.2**、V1.0 主板和 240 × 240 E6 彩屏。按键体验页下载后可直接用浏览器打开，无需连接设备。
