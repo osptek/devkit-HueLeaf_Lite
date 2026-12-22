@@ -44,4 +44,3 @@ HueLeaf Lite 是一枚 1.54 英寸的墨水屏挂件。用微信传图，最多�
 | 开发 | [BLE 协议](docs/ble.md) · [相册与存储](docs/storage.md) · [Python 示例](examples/README.md) · [ESP-IDF 外设探测](examples/lite_probe/README.md) |
 | 维护 | [固件说明](docs/firmware.md) · [验证记录](docs/validation.md) · [版本记录](CHANGELOG.md) · [反馈问题](CONTRIBUTING.md) |
 
-![彩叶 Lite 正面](docs/images/desk.png)
