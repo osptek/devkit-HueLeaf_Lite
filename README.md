@@ -3,6 +3,10 @@
 [English](README_EN.md)　·　[V0.1 预发布](RELEASE.md)　·　[用户手册](docs/03-User-Manual.pdf)  ·　[规格书](docs/02-Specification.pdf)
 
 ![书包上的蓝鲸、挎包上的拿铁和手提包上的星球](docs/images/carry.png)
+<img width="1122" height="566" alt="image" src="https://github.com/user-attachments/assets/e1c7064f-db0c-4ec1-9541-7cb64e77b5e6" />
+<img width="932" height="1040" alt="image" src="https://github.com/user-attachments/assets/9067e862-22fd-4d1c-82b5-d004c775788d" />
+
+
 
 HueLeaf Lite 是一枚 1.54 英寸的墨水屏挂件。用微信传图，最多可存 10 张。短按 **POWER** 切换照片，关机后也能保留画面。
 
