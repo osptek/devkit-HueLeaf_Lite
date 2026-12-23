@@ -1,6 +1,6 @@
 # 版本记录
 
-[返回首页](README.md) · [上手指南](docs/getting-started.md) · [验证记录](docs/validation.md)
+[返回首页](README.md) · [上手指南](docs/getting-started.md)
 
 ## 1.0.2 · 统一第一次关机的画面
 

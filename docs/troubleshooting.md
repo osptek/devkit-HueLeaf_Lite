@@ -1,6 +1,6 @@
 # 彩叶 Lite 常见问题
 
-[首页](../README.md) · [第一次使用](getting-started.md) · [设备测试](factory.md) · [报告问题](../CONTRIBUTING.md)
+[首页](../README.md) · [第一次使用](getting-started.md) · [设备测试](factory.md) · [报告问题](https://github.com/osptek/devkit-HueLeaf_Lite/issues)
 
 ## 微信连接
 
@@ -67,4 +67,4 @@
 
 ## 仍然有问题
 
-请按[故障模板](../.github/ISSUE_TEMPLATE/bug_report.md)提供软件和硬件版本、手机系统和微信版本、供电方式、操作顺序、屏幕现象和重现次数。软件版本和硬件版本都能在「设置」里找到。上传照片或日志前，请遮住个人图像、设备尾号、完整蓝牙名称和地址。
+请在 [GitHub Issues](https://github.com/osptek/devkit-HueLeaf_Lite/issues) 中提供软件和硬件版本、手机系统和微信版本、供电方式、操作顺序、屏幕现象和重现次数。软件版本和硬件版本都能在「设置」里找到。请勿上传整片 Flash 备份或配对数据。上传照片或日志前，请遮住个人图像、设备尾号、完整蓝牙名称和地址。

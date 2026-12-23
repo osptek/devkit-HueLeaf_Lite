@@ -4,7 +4,7 @@
 
 **设备已安装固件时，可在「设置 → 软件版本」查看版本号。** 换照片时，在微信搜索小程序「鱼鹰开源」，进入[彩叶 HueLeaf Lite](getting-started.md#2-用微信连接)。重测设备时，打开「设置 → 设备测试」。这两项操作都不需要刷机。
 
-本指南适用于 **V1.0 硬件、ESP32-H2、4 MiB Flash、1.54 英寸 E6 240 × 240 彩屏**。仓库提供文档和离线示例。以下步骤仅供已取得完整、可信的同版固件包的维护人员使用。包中的 `<version>` 代表实际版本号。请先对照[验证记录](validation.md)核实构建和目标板。相邻版本的测试结果不能替代本版验收。
+本指南适用于 **V1.0 硬件、ESP32-H2、4 MiB Flash、1.54 英寸 E6 240 × 240 彩屏**。仓库提供文档和离线示例。以下步骤仅供已取得完整、可信的同版固件包的维护人员使用。包中的 `<version>` 代表实际版本号。请先对照同版固件包的校验清单核实构建和目标板。相邻版本的测试结果不能替代本版验收。
 
 ## 选对镜像
 
@@ -144,4 +144,4 @@ Invoke-HueLeafFlashTool --after no_reset write_flash 0x0 $Blank
 Invoke-HueLeafFlashTool --after hard_reset verify_flash 0x0 $Blank
 ```
 
-同一固件负责设备测试和日常使用。第一轮自检后，按[第一次使用](getting-started.md)验证实际传图。具体测试范围见[验证记录](validation.md)。
+同一固件负责设备测试和日常使用。第一轮自检后，按[第一次使用](getting-started.md)验证实际传图。自检步骤和实屏检查方法见[设备测试](factory.md)。

@@ -1,6 +1,6 @@
 # 设备测试
 
-[项目首页](../README.md) · [按键与上手](getting-started.md) · [硬件](hardware.md) · [验证记录](validation.md)
+[项目首页](../README.md) · [按键与上手](getting-started.md) · [硬件](hardware.md)
 
 **看屏幕左上角。** 出现 `TEST` 表示彩叶正在自检。请准备一条 USB-C 线。按提示操作按键、倾斜机身、接入电源，其余步骤由设备自动完成。
 

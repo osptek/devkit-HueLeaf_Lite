@@ -67,4 +67,4 @@ This guide covers firmware **1.0.2**, the V1.0 board and the 240 × 240 E6 displ
 | Product | [Overview](docs/01-HueLeaf-Lite.pdf) · [Specifications](docs/02-Specification.pdf) |
 | Hardware | [Schematic](hardware/HueLeaf_Lite_Schematic_V1.0.pdf) · [Component placement](hardware/HueLeaf_Lite_Placement_V1.0.pdf) · [Pinout](docs/hardware.md) |
 | Development | [BLE protocol](docs/ble.md) · [Album and storage](docs/storage.md) · [Python examples](examples/README.md) · [ESP-IDF board probe](examples/lite_probe/README.md) |
-| Maintenance | [Firmware guide](docs/firmware.md) · [Validation records](docs/validation.md) · [Changelog](CHANGELOG.md) · [Report an issue](https://github.com/osptek/devkit-HueLeaf_Lite/issues) |
+| Maintenance | [Firmware guide](docs/firmware.md) · [Changelog](CHANGELOG.md) · [Report an issue](https://github.com/osptek/devkit-HueLeaf_Lite/issues) |

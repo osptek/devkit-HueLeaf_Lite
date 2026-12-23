@@ -1,6 +1,6 @@
 # 把第一张照片放进彩叶
 
-[首页](../README.md) · [双面上手卡](quickstart.pdf) · [设备测试](factory.md) · [常见问题](troubleshooting.md)
+[首页](../README.md) · [用户手册](03-User-Manual.pdf) · [设备测试](factory.md) · [常见问题](troubleshooting.md)
 
 适用于彩叶 Lite 1.54 英寸 E6 彩屏版，固件 **1.0.2**。请准备一部装有微信的手机、一张照片和一条 USB-C 线。也可先下载[离线按键体验](try.html)，熟悉两个按键的用法。
 
